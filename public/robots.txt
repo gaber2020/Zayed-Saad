@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# حدّث الرابط أدناه بنطاق الموقع الرسمي بعد النشر
+Sitemap: https://example.sa/sitemap.xml

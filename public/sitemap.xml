@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- حدّث النطاق https://example.sa إلى النطاق الرسمي للمكتب قبل الإطلاق -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.sa/</loc><priority>1.0</priority></url>
+  <url><loc>https://example.sa/practice-areas</loc><priority>0.9</priority></url>
+  <url><loc>https://example.sa/practice-areas/commercial</loc><priority>0.8</priority></url>
+  <url><loc>https://example.sa/practice-areas/labor</loc><priority>0.8</priority></url>
+  <url><loc>https://example.sa/practice-areas/personal-status</loc><priority>0.8</priority></url>
+  <url><loc>https://example.sa/practice-areas/real-estate</loc><priority>0.8</priority></url>
+  <url><loc>https://example.sa/practice-areas/criminal</loc><priority>0.8</priority></url>
+  <url><loc>https://example.sa/team</loc><priority>0.8</priority></url>
+  <url><loc>https://example.sa/consultations</loc><priority>0.9</priority></url>
+  <url><loc>https://example.sa/book</loc><priority>0.95</priority></url>
+  <url><loc>https://example.sa/insights</loc><priority>0.7</priority></url>
+  <url><loc>https://example.sa/contact</loc><priority>0.85</priority></url>
+  <url><loc>https://example.sa/privacy</loc><priority>0.3</priority></url>
+  <url><loc>https://example.sa/terms</loc><priority>0.3</priority></url>
+  <url><loc>https://example.sa/disclaimer</loc><priority>0.3</priority></url>
+</urlset>

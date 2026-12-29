@@ -1,0 +1,6 @@
+{
+  "name": "مكتب المحامي زايد سعد للمحاماة والاستشارات القانونية",
+  "description": "مكتب محاماة واستشارات قانونية في مكة المكرمة (حي النسيم). حجز استشارات قانونية حضورية وعن بُعد، مراجعة العقود، والتمثيل القضائي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
